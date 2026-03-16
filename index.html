@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkpoint 04 - Responsive Web</title>
+    
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="container section-margin flex-between">
+        <div class="logo">
+            <i class="fa-solid fa-headphones cyan-text"></i> <span class="cyan-text">Music</span>
+        </div>
+        <div class="right-nav">
+            <nav>
+                <ul class="flex-between nav-links">
+                    <li><a href="#">Playlist</a></li>
+                    <li><a href="#">Artistas</a></li>
+                    <li><a href="#">Downloads</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="btn-outline">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container section-margin flex-between hero-1">
+            <div class="hero-text">
+                <h1>Música para todos os <br> <span class="cyan-text">momentos da sua vida.</span></h1>
+                <p>Lorem, Ipsum dolor sit amet consectetur adipisicing elit. Excepturi, expedita!</p>
+                <a href="#" class="btn-text">Vamos começar <i class="fa-solid fa-play"></i></a>
+            </div>
+            <div class="hero-image-container">
+                <img src="./imagens/user1.png" alt="Pessoa sorrindo com fone de ouvido" class="hero-img">
+            </div>
+        </section>
+
+        <section class="hero container section-margin flex-between hero-2">
+            <div class="hero-image-container">
+                <img src="./imagens/user2.png" alt="Pessoa de olhos fechados ouvindo música" class="hero-img">
+            </div>
+            <div class="hero-text">
+                <h1><span class="cyan-text">Ouça as suas músicas,</span> <br> crie suas playlists exclusivas.</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Excepturi, expedita!</p>
+                <a href="#" class="btn-text">Criar suas playlists <i class="fa-solid fa-play"></i></a>
+            </div>
+        </section>
+
+        <section class="downloads container section-margin">
+            <h2>Músicas mais baixadas</h2>
+            <div class="artists-wrapper flex-between">
+                <div class="artist-card">
+                    <img src="./imagens/artista1.jpg" alt="Foto do Artista ABCD" class="artist-img">
+                    <p class="cyan-text">Artista ABCD</p>
+                    <p>Lorem ipsum dolor</p>
+                </div>
+                <div class="artist-card">
+                    <img src="./imagens/artista2.jpg" alt="Foto do Artista EFGH" class="artist-img">
+                    <p class="cyan-text">Artista EFGH</p>
+                    <p>Lorem ipsum dolor</p>
+                </div>
+                <div class="artist-card">
+                    <img src="./imagens/artista3.jpg" alt="Foto do Artista IJKL" class="artist-img">
+                    <p class="cyan-text">Artista IJKL</p>
+                    <p>Lorem ipsum dolor</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container section-margin footer-layout">
+        <div class="footer-col">
+            <h3>Music</h3>
+            <ul>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Trabalhe</a></li>
+                <li><a href="#">Contatos</a></li>
+            </ul>
+            <div class="social-icons desktop-icons">
+                <a href="#"><i class="fa-brands fa-instagram social"></i></a>
+                <a href="#"><i class="fa-brands fa-discord social"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube social"></i></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h3>Comunidade</h3>
+            <ul>
+                <li><a href="#">Artistas</a></li>
+                <li><a href="#">Desenvolvedores</a></li>
+                <li><a href="#">Direitos Legais</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>Links</h3>
+            <ul>
+                <li><a href="#">Suporte</a></li>
+                <li><a href="#">Web Player</a></li>
+                <li><a href="#">Free Mobile App</a></li>
+            </ul>
+        </div>
+        
+        <div class="social-icons mobile-icons">
+            <a href="#"><i class="fa-brands fa-instagram social"></i></a>
+            <a href="#"><i class="fa-brands fa-discord social"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube social"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
